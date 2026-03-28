@@ -4,6 +4,7 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .env
+
 *.pyc
 *.pyo
 *.pyd
@@ -12,5 +13,5 @@ __pycache__/
 uploads/
 coverage.xml
 htmlcov/
-.env.example
 
+.env.example
